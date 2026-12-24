@@ -1,0 +1,13 @@
+{
+  "version": 1,
+  "actualizado": "2026-12-24",
+  "asesores": [
+    {
+      "id": "rodrigo-maldonado",
+      "nombre": "Rodrigo Maldonado",
+      "catalogo": "rodrigo-maldonado/index.json",
+      "activo": true,
+      "estado": "revision_pendiente"
+    }
+  ]
+}
