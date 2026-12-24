@@ -1,0 +1,38 @@
+[
+  {
+    "id": "alana-wellness-living",
+    "nombre": "Alana | Wellness Living",
+    "tipo": "departamento_desarrollo",
+    "ubicacion": "Riviera Nayarit",
+    "precio_publicado": "4800000 MXN",
+    "resumen": "Desarrollo de departamentos; ficha actual indica desde 1 recámara.",
+    "imagen_actual": "images/alana.jpg",
+    "whatsapp": "https://wa.me/523221077202",
+    "perfil_asesor": "https://ventasrodrigomaldonado-ux.github.io/VERONICA-TORREZ-PERFIL/",
+    "estado_revision": "verificar_vigencia"
+  },
+  {
+    "id": "sendas",
+    "nombre": "Sendas | Exclusividad y confort",
+    "tipo": "departamento",
+    "ubicacion": "Puerto Vallarta, Jalisco",
+    "precio_publicado": "1661399.11 MXN",
+    "resumen": "2 recámaras · coto privado.",
+    "imagen_actual": "images/sendas.jpg",
+    "whatsapp": "https://wa.me/523221077202",
+    "perfil_asesor": "https://ventasrodrigomaldonado-ux.github.io/VERONICA-TORREZ-PERFIL/",
+    "estado_revision": "verificar_vigencia"
+  },
+  {
+    "id": "coto-mistral",
+    "nombre": "Coto Mistral",
+    "tipo": "departamento",
+    "ubicacion": "San Vicente, Nayarit",
+    "precio_publicado": "Desde 998000 MXN",
+    "resumen": "2 recámaras · 1 baño · 1 cajón de estacionamiento. Precios y disponibilidad requieren actualización.",
+    "imagen_actual": "images/coto-mistral.jpg",
+    "whatsapp": "https://wa.me/523221077202",
+    "perfil_asesor": "https://ventasrodrigomaldonado-ux.github.io/VERONICA-TORREZ-PERFIL/",
+    "estado_revision": "verificar_vigencia"
+  }
+]
