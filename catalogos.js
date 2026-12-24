@@ -74,6 +74,7 @@
 
   async function cargarCatalogos() {
     if (!SECTION) return;
+    SECTION.style.visibility = "hidden";
     SECTION.replaceChildren(crear("p", "search-help", "Cargando propiedades disponibles..."));
 
     try {
@@ -103,9 +104,11 @@
           "search-help",
           "Estamos actualizando los catálogos. Próximamente encontrarás aquí las propiedades verificadas y publicadas."
         ));
+        SECTION.style.visibility = "visible";
         return;
       }
       fichas.forEach(function (ficha) { SECTION.appendChild(ficha); });
+      SECTION.style.visibility = "visible";
       if (typeof window.buscarPropiedades === "function") window.buscarPropiedades();
     } catch (error) {
       console.error("Error al cargar los catálogos del Market:", error);
@@ -114,6 +117,7 @@
         "search-help",
         "No fue posible cargar el catálogo en este momento. Intenta nuevamente más tarde."
       ));
+      SECTION.style.visibility = "visible";
     }
   }
 
