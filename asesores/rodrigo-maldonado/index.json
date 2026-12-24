@@ -1,0 +1,84 @@
+{
+  "version": 1,
+  "asesor_id": "rodrigo-maldonado",
+  "actualizado": "2026-12-24",
+  "propiedades": [
+    {
+      "id": "villa-sol",
+      "nombre": "Casa Villa Sol",
+      "tipo": "casa",
+      "ubicacion": "Puerto Vallarta, Jalisco",
+      "precio_publicado": "4273000 MXN",
+      "resumen": "3 recámaras · 2.5 baños · cochera para 2 autos",
+      "imagen": "../../images/villa-sol.jpg",
+      "estado": "revision_pendiente",
+      "visible_en_market": false
+    },
+    {
+      "id": "terreno-av-poetas",
+      "nombre": "Terreno Av. de los Poetas",
+      "tipo": "terreno",
+      "ubicacion": "Puerto Vallarta, Jalisco",
+      "precio_publicado": "10500 MXN por m²",
+      "resumen": "2,100 m² · uso mixto · esquina comercial",
+      "imagen": "../../images/terreno-poetas.jpg",
+      "estado": "revision_pendiente",
+      "visible_en_market": false
+    },
+    {
+      "id": "dos-lagunas",
+      "nombre": "Terreno Dos Lagunas",
+      "tipo": "terreno",
+      "ubicacion": "Riviera Nayarit",
+      "precio_publicado": "1500 MXN por m²",
+      "resumen": "La ficha actual requiere confirmar superficie, características y precio.",
+      "imagen": "../../images/dos-lagunas.jpg",
+      "estado": "corregir_datos",
+      "visible_en_market": false
+    },
+    {
+      "id": "alana-wellness-living",
+      "nombre": "Alana | Wellness Living",
+      "tipo": "departamento_desarrollo",
+      "ubicacion": "Riviera Nayarit",
+      "precio_publicado": "4800000 MXN",
+      "resumen": "Desarrollo de departamentos; ficha actual indica desde 1 recámara.",
+      "imagen": "../../images/alana.jpg",
+      "estado": "revision_pendiente",
+      "visible_en_market": false
+    },
+    {
+      "id": "sendas",
+      "nombre": "Sendas | Exclusividad y confort",
+      "tipo": "departamento",
+      "ubicacion": "Puerto Vallarta, Jalisco",
+      "precio_publicado": "1661399.11 MXN",
+      "resumen": "2 recámaras · coto privado.",
+      "imagen": "../../images/sendas.jpg",
+      "estado": "revision_pendiente",
+      "visible_en_market": false
+    },
+    {
+      "id": "tierra-vida",
+      "nombre": "Tierra Vida",
+      "tipo": "desarrollo_mixto",
+      "ubicacion": "Tepic, Nayarit",
+      "precio_publicado": "Desde 1350000 MXN",
+      "resumen": "Casas, departamentos y terrenos; desarrollo privado con control de acceso.",
+      "imagen": "../../images/tierra-vida.jpg",
+      "estado": "revision_pendiente",
+      "visible_en_market": false
+    },
+    {
+      "id": "coto-mistral",
+      "nombre": "Coto Mistral",
+      "tipo": "departamento",
+      "ubicacion": "San Vicente, Nayarit",
+      "precio_publicado": "Desde 998000 MXN",
+      "resumen": "2 recámaras · 1 baño · 1 cajón de estacionamiento. Precio y disponibilidad por confirmar.",
+      "imagen": "../../images/coto-mistral.jpg",
+      "estado": "revision_pendiente",
+      "visible_en_market": false
+    }
+  ]
+}
