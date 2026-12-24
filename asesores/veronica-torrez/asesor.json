@@ -1,0 +1,14 @@
+{
+  "id": "veronica-torrez",
+  "nombre": "Verónica Torrez",
+  "perfil_publico": "https://ventasrodrigomaldonado-ux.github.io/VERONICA-TORREZ-PERFIL/",
+  "whatsapp": "https://wa.me/523221077202",
+  "telefono_internacional": "+523221077202",
+  "fotografia": {
+    "archivo_local": "foto-perfil/veronica-torrez.jpg",
+    "estado": "pendiente_de_exportacion",
+    "origen": "Perfil profesional; la fotografía se administra desde el perfil y su almacenamiento conectado."
+  },
+  "redes": {},
+  "nota": "La fotografía local debe exportarse desde el perfil profesional antes de marcarla como disponible."
+}
