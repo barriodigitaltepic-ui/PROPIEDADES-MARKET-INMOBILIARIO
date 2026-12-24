@@ -35,6 +35,7 @@
     img.src = new URL(propiedad.imagen, catalogoURL).href;
     img.alt = propiedad.nombre || "Propiedad";
     img.loading = "lazy";
+    img.addEventListener("error", function () { img.style.display = "none"; });
     img.addEventListener("click", function () {
       if (typeof window.abrirModal === "function") window.abrirModal(img.src);
     });
@@ -43,6 +44,7 @@
     const nameBox = crear("div", "property-name");
     nameBox.appendChild(crear("h3", "", propiedad.nombre || "Propiedad"));
     nameBox.appendChild(crear("p", "", propiedad.resumen || ""));
+    nameBox.appendChild(crear("p", "", "Asesor: " + (asesor.nombre || "Equipo Market")));
 
     const city = crear("div", "property-city", propiedad.ubicacion || "");
     const price = crear("div", "property-price", propiedad.precio_publicado || "Consultar");
