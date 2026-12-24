@@ -1,0 +1,50 @@
+[
+  {
+    "id": "villa-sol",
+    "nombre": "Casa Villa Sol",
+    "tipo": "casa",
+    "ubicacion": "Puerto Vallarta, Jalisco",
+    "precio_publicado": "4273000 MXN",
+    "resumen": "3 recámaras · 2.5 baños · cochera para 2 autos",
+    "imagen_actual": "images/villa-sol.jpg",
+    "whatsapp": "https://wa.me/523221340289",
+    "perfil_asesor": "https://ventasrodrigomaldonado-ux.github.io/RODRIGO-MALDONADO-PERFIL/",
+    "estado_revision": "verificar_vigencia"
+  },
+  {
+    "id": "terreno-av-poetas",
+    "nombre": "Terreno Av. de los Poetas",
+    "tipo": "terreno",
+    "ubicacion": "Puerto Vallarta, Jalisco",
+    "precio_publicado": "10500 MXN por m²",
+    "resumen": "2,100 m² · uso mixto · esquina comercial",
+    "imagen_actual": "images/terreno-poetas.jpg",
+    "whatsapp": "https://wa.me/523221340289",
+    "perfil_asesor": "https://ventasrodrigomaldonado-ux.github.io/RODRIGO-MALDONADO-PERFIL/",
+    "estado_revision": "verificar_vigencia"
+  },
+  {
+    "id": "dos-lagunas",
+    "nombre": "Terreno Dos Lagunas",
+    "tipo": "terreno",
+    "ubicacion": "Riviera Nayarit",
+    "precio_publicado": "1500 MXN por m²",
+    "resumen": "La ficha actual requiere confirmar superficie, características y precio.",
+    "imagen_actual": "images/dos-lagunas.jpg",
+    "whatsapp": "https://wa.me/523221340289",
+    "perfil_asesor": "https://ventasrodrigomaldonado-ux.github.io/RODRIGO-MALDONADO-PERFIL/",
+    "estado_revision": "corregir_y_verificar_datos"
+  },
+  {
+    "id": "tierra-vida",
+    "nombre": "Tierra Vida",
+    "tipo": "desarrollo_mixto",
+    "ubicacion": "Tepic, Nayarit",
+    "precio_publicado": "Desde 1350000 MXN",
+    "resumen": "Casas, departamentos y terrenos; desarrollo privado con control de acceso.",
+    "imagen_actual": "images/tierra-vida.jpg",
+    "whatsapp": "https://wa.me/523221340289",
+    "perfil_asesor": "https://ventasrodrigomaldonado-ux.github.io/RODRIGO-MALDONADO-PERFIL/",
+    "estado_revision": "verificar_vigencia"
+  }
+]
