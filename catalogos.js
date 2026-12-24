@@ -80,7 +80,7 @@
       const fichas = [];
 
       for (const entry of (registry.asesores || [])) {
-        if (entry.activo !== true) continue;
+        if (entry.activo !== true || entry.estado !== "activo") continue;
 
         const catalogoURL = new URL(entry.catalogo, registryURL);
         const [catalogo, asesor] = await Promise.all([
